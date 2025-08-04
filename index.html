@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div
+      class="top-bar d-flex justify-content-between align-items-center"
+      style="border-radius: 0%"
+    >
+      <!-- Logo -->
+      <h1>facebook</h1>
+
+      <!-- Formulario de inicio de sesión -->
+      <form
+        action="login.php"
+        method="post"
+        class="d-flex gap-3 align-items-center form-login"
+      >
+        <div>
+          <label class="text-white small">Email or Phone</label>
+          <input
+            type="text"
+            class="form-control form-control-sm"
+            name="email"
+            required
+          />
+          <!-- Checkbox para mantener sesión iniciada -->
+          <div class="form-check">
+            <input
+              class="form-check-input"
+              type="checkbox"
+              id="keepLoggedIn"
+              name="keepLoggedIn"
+            />
+            <label class="form-check-label text-white small" for="keepLoggedIn">
+              Keep me logged in
+            </label>
+          </div>
+        </div>
+        <div>
+          <label class="text-white small">Password</label>
+          <input
+            type="password"
+            class="form-control form-control-sm"
+            name="password"
+            required
+          />
+          <a href="#" class="text-white small text-decoration-none"
+            >Forgot your password?</a
+          >
+        </div>
+        <div class="d-flex align-items-end">
+          <!-- Botón de inicio de sesión -->
+          <button type="submit" class="btn btn-sm btn-primary shadow-custom">
+            Log In
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Contenido principal dividido en 2 columnas -->
+    <div class="container mt-5">
+      <div class="row">
+        <!-- Columna izquierda.  Mapa-->
+        <div class="col-md-6 mt-5">
+          <h3 class="mb-4">
+            Facebook helps you connect and share with the people in your life.
+          </h3>
+          <img
+            src="assets/img/people3.png"
+            alt="world map"
+            class="map-image img-fluid"
+          />
+        </div>
+        <!-- Columna derecha: Formulario de registro -->
+        <div class="col-md-6 mt-3">
+          <div class="">
+            <h2>Sign Up</h2>
+            <p>It's free and always will be.</p>
+            <form id="signupForm" method="post">
+              <div class="row mb-2">
+                <div class="col">
+                  <input
+                    type="text"
+                    name="firstName"
+                    id="firstName"
+                    class="form-control"
+                    placeholder="First Name"
+                  />
+                </div>
+                <div class="col">
+                  <input
+                    type="text"
+                    name="lastName"
+                    id="lastName"
+                    class="form-control"
+                    placeholder="Last Name"
+                  />
+                </div>
+              </div>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                class="form-control mb-2"
+                placeholder="Your email"
+              />
+              <input
+                type="email"
+                name="emailConfirm"
+                id="emailConfirm"
+                class="form-control mb-2"
+                placeholder="Re-enter Email"
+              />
+              <input
+                type="password"
+                name="password"
+                id="password"
+                class="form-control mb-2"
+                placeholder="New Password"
+              />
+
+              <label class="form-label mt-2">Birthday:</label>
+              <div class="d-flex gap-2 mb-2">
+                <select class="form-select form-select-sm w-auto" id="month">
+                  <option disabled selected>Month</option>
+                  <option>January</option>
+                  <option>February</option>
+                  <option>March</option>
+                  <option>April</option>
+                  <option>May</option>
+                  <option>June</option>
+                  <option>July</option>
+                  <option>August</option>
+                  <option>September</option>
+                  <option>October</option>
+                  <option>November</option>
+                  <option>December</option>
+                </select>
+                <select class="form-select form-select-sm w-auto" id="day">
+                  <option disabled selected>Day</option>
+                </select>
+                <select class="form-select form-select-sm w-auto" id="year">
+                  <option disabled selected>Year</option>
+                </select>
+                <p class="align-self-center flex-grow-1 text small m-0">
+                  <a href="#" class="text-decoration-none"
+                    >Why do I need to provide my birthday?</a
+                  >
+                </p>
+              </div>
+
+              <div class="form-check form-check-inline mt-3">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="gender"
+                  id="female"
+                />
+                <label class="form-check-label" for="female">Female</label>
+              </div>
+
+              <div class="form-check form-check-inline mb-3">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="gender"
+                  id="male"
+                />
+                <label class="form-check-label" for="female">Male</label>
+              </div>
+              <!-- Términos y condiciones -->
+              <p class="small">
+                By clicking Sign Up, you agree to our
+                <a
+                  href="https://www.facebook.com/terms.php"
+                  target="_blank"
+                  class="text-decoration-none"
+                  >Terms</a
+                >
+                and that you have read our
+                <a
+                  href="https://www.facebook.com/about/privacy"
+                  target="_blank"
+                  class="text-decoration-none"
+                  >Data Use Policy</a
+                >, including our
+                <a
+                  href="https://www.facebook.com/policies/cookies/"
+                  target="_blank"
+                  class="text-decoration-none"
+                  >Cookie Use</a
+                >
+                <!-- Botón de registro -->
+              </p>
+
+              <div class="btn-submit" style="border-bottom: 1px solid black">
+                <button type="submit" class="btn btn-success signup-btn mb-4">
+                  Sign Up
+                </button>
+              </div>
+
+              <p class="mt-3 small">
+                <a href="#">Create a page</a> for a celebrity, band or business.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+      <div class="footer-contents">
+        <ol>
+          <li><a href="#">English (UK)</a></li>
+          <li><a href="#">മലയാളം</a></li>
+          <li><a href="#">தமிழ்</a></li>
+          <li><a href="#">తెలుగు</a></li>
+          <li><a href="#">বাংলা</a></li>
+          <li><a href="#">اردو</a></li>
+          <li><a href="#">हिन्दी</a></li>
+          <li><a href="#">ಕನ್ನಡ</a></li>
+          <li><a href="#">Español</a></li>
+          <li><a href="#">Português (Brasil)</a></li>
+          <li><a href="#">Français (France)</a></li>
+          <li><button>+</button></li>
+        </ol>
+
+        <ol>
+          <li><a href="#">Sign Up</a></li>
+          <li><a href="#">Log In </a></li>
+          <li><a href="#">Messenger</a></li>
+          <li><a href="#">Facebook Lite</a></li>
+          <li><a href="#">Watch</a></li>
+          <li><a href="#">Pages</a></li>
+          <li><a href="#">Page categories</a></li>
+          <li><a href="#">Places</a></li>
+          <li><a href="#">Games</a></li>
+          <li><a href="#">Marketplace</a></li>
+          <li><a href="#">Help</a></li>
+          <li><a href="#">PayGroups</a></li>
+          <li><a href="#">Portal</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Messenger</a></li>
+          <li><a href="#">Watch</a></li>
+          <li><a href="#">People</a></li>
+          <li><a href="#">Locations</a></li>
+          <li><a href="#">PayGroups</a></li>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Information</a></li>
+          <li><a href="#">Local</a></li>
+        </ol>
+        <small>facebook © 2025</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
+  </body>
+</html>
